@@ -1,0 +1,50 @@
+requests
+azure-functions
+azure-identity
+azure-keyvault-secrets
+azure-storage-blob
+azure-data-tables
+azure-cosmos
+colorlog==6.9.0
+openai==1.93.3
+gunicorn
+PyPDF2
+python-docx
+python-pptx
+openpyxl
+numpy
+sentence_transformers
+eventlet>=0.24.1
+scipy
+pandas
+datetime
+matplotlib
+pillow>=10.3.0 # not directly required, pinned by Snyk to avoid a vulnerability
+transformers==4.49.0
+wheel>=0.38.0 # not directly required, pinned by Snyk to avoid a vulnerability
+markdown
+pre-commit==3.5.0 # precommit hooks
+flake8==6.1.0
+fastapi
+uvicorn
+python-dotenv
+setuptools==70.0.0 # per Snyk alert
+spacy>=3.0.0,<4.0.0
+en_core_web_sm @ https://github.com/explosion/spacy-models/releases/download/en_core_web_sm-3.7.1/en_core_web_sm-3.7.1-py3-none-any.whl
+pytest
+pytest-cov
+pytest-env
+email-validator
+datadog
+ddtrace==2.20.1
+JSON-log-formatter
+google-cloud-bigquery
+rank_bm25
+python-semantic-release==9.21.0  # For automated versioning and releases
+msal
+deepeval==3.0.0
+mypy
+pandas-stubs
+pyright
+scipy-stubs
+types-requests
