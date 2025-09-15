@@ -48,3 +48,4 @@ pandas-stubs
 pyright
 scipy-stubs
 types-requests
+dask
