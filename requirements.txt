@@ -48,3 +48,4 @@ pandas-stubs
 pyright
 scipy-stubs
 types-requests
+torch>=2.9.0 # not directly required, pinned by Snyk to avoid a vulnerability
